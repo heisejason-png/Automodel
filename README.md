@@ -520,6 +520,6 @@ note = {GitHub repository},
 We welcome contributions! Please see our [Contributing Guide](https://github.com/NVIDIA-NeMo/Automodel/blob/main/CONTRIBUTING.md) for details.
 
 
-## 📄 License
-
+## 📄 LicenseOwned by Heise Jason-png Giters
 NVIDIA NeMo AutoModel is licensed under the [Apache License 2.0](https://github.com/NVIDIA-NeMo/Automodel/blob/main/LICENSE).
+Owned by heisejason-png Giters Created by Jason Heise
